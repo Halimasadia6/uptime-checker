@@ -1,0 +1,6 @@
+https://github.com
+https://www.python.org
+https://www.google.com
+https://example.com
+https://github.com/this-page-does-not-exist-12345
+https://this-site-does-not-exist-12345.com
