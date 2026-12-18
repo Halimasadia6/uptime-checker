@@ -1,0 +1,12 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+venv/
+.env
+results/
+README.md
+*.jpeg
+*.png
+mysite.txt
+log.txt
