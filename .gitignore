@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 venv/
 .env
+results/
+mysite.txt
+log.txt
