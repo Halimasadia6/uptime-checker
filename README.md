@@ -80,3 +80,5 @@ Every run appends new entries, so the history grows over time. A missing or corr
 
 ## Example Docker run
 ![Docker run](docker-run.jpeg)
+
+![Tests](https://github.com/halimasadia6/uptime-checker/actions/workflows/test.yml/badge.svg)

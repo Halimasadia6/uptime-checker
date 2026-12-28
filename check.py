@@ -22,7 +22,7 @@ def get_timeout():
         return DEFAULT_TIMEOUT
 
 
-def check(url, timeout):
+def check_site(url, timeout=DEFAULT_TIMEOUT):
     start = time.time()
     try:
         r = requests.get(url, timeout=timeout)
@@ -32,6 +32,11 @@ def check(url, timeout):
     except requests.exceptions.RequestException as e:
         return {"url": url, "status": "DOWN", "code": None, "ms": None,
                 "error": type(e).__name__}
+
+
+def read_sites(path):
+    with open(path) as f:
+        return [line.strip() for line in f if line.strip()]
 
 
 def load_history(path):
@@ -81,8 +86,7 @@ def main():
     timeout = get_timeout()
 
     try:
-        with open(args.file) as f:
-            urls = [line.strip() for line in f if line.strip()]
+        urls = read_sites(args.file)
     except OSError as e:
         print(f"Cannot read {args.file}: {e}", file=sys.stderr)
         sys.exit(2)
@@ -91,7 +95,7 @@ def main():
         print("Site list is empty", file=sys.stderr)
         sys.exit(2)
 
-    results = [check(u, timeout) for u in urls]
+    results = [check_site(u, timeout) for u in urls]
     save_history(results_file, results)
 
     if args.json:
