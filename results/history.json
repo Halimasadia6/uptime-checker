@@ -428,5 +428,48 @@
     "code": null,
     "ms": null,
     "error": "ConnectionError"
+  },
+  {
+    "time": "2026-12-31T07:37:06+00:00",
+    "url": "https://github.com",
+    "status": "UP",
+    "code": 200,
+    "ms": 36
+  },
+  {
+    "time": "2026-12-31T07:37:06+00:00",
+    "url": "https://www.python.org",
+    "status": "UP",
+    "code": 200,
+    "ms": 39
+  },
+  {
+    "time": "2026-12-31T07:37:06+00:00",
+    "url": "https://www.google.com",
+    "status": "UP",
+    "code": 200,
+    "ms": 56
+  },
+  {
+    "time": "2026-12-31T07:37:06+00:00",
+    "url": "https://example.com",
+    "status": "UP",
+    "code": 200,
+    "ms": 22
+  },
+  {
+    "time": "2026-12-31T07:37:06+00:00",
+    "url": "https://github.com/this-page-does-not-exist-12345",
+    "status": "DOWN",
+    "code": 404,
+    "ms": 83
+  },
+  {
+    "time": "2026-12-31T07:37:06+00:00",
+    "url": "https://this-site-does-not-exist-12345.com",
+    "status": "DOWN",
+    "code": null,
+    "ms": null,
+    "error": "ConnectionError"
   }
 ]
